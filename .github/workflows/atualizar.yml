@@ -1,0 +1,37 @@
+name: Atualizar laudos
+
+on:
+  schedule:
+    - cron: "23 13 * * 2"   # toda terça, 10h23 em São Luís
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["balneabilidade/**"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: atualizar-laudos
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -q && sudo apt-get install -y -q tesseract-ocr tesseract-ocr-por poppler-utils
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python -m balneabilidade.coleta
+      - run: python -m balneabilidade.graficos
+      - name: Salvar dados
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dados docs/historico.png
+          git diff --cached --quiet || git commit -m "Laudos de balneabilidade atualizados"
+          git push

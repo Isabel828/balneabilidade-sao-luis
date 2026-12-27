@@ -1,0 +1,6 @@
+pypdf>=4.0
+pandas>=2.0
+matplotlib>=3.8
+streamlit>=1.30
+pydeck>=0.8
+pytest>=8.0
