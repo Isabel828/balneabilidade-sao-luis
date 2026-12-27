@@ -122,7 +122,7 @@ No Linux: `sudo apt install tesseract-ocr tesseract-ocr-por poppler-utils`. No W
 | PDF escaneado | OCR em português, 200 dpi |
 | Número de condições diferente de 22 | Laudo marcado como ilegível |
 | Sem "Data da última coleta" | Usa a data final do período de monitoramento |
-| Link quebrado no site | Registrado como erro de download e tentado de novo só se apagado do registro |
+| Falha de download | Três tentativas com espera crescente; se ainda falhar, fica como erro e é tentado de novo na próxima execução |
 | Dois laudos com a mesma data de coleta | Vale o último processado |
 
 O critério de próprio ou impróprio é o da Resolução CONAMA nº 274/2000, aplicado pela SEMA.

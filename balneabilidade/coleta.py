@@ -36,10 +36,18 @@ def listar_pdfs(html: str, base: str = PAGINA) -> list[str]:
     return urls
 
 
-def _baixar(url: str) -> bytes:
+def _baixar(url: str, tentativas: int = 3) -> bytes:
+    """O site às vezes derruba a conexão: tenta de novo com espera crescente."""
     pedido = urllib.request.Request(urllib.parse.quote(url, safe=":/?=&%~()"), headers={"User-Agent": AGENTE})
-    with urllib.request.urlopen(pedido, timeout=60) as resposta:
-        return resposta.read()
+    for tentativa in range(1, tentativas + 1):
+        try:
+            with urllib.request.urlopen(pedido, timeout=60) as resposta:
+                return resposta.read()
+        except Exception:
+            if tentativa == tentativas:
+                raise
+            time.sleep(5 * tentativa)
+    raise RuntimeError("não alcançado")
 
 
 def _ler_csv(caminho: Path) -> list[dict]:
@@ -82,7 +90,9 @@ def _salvar(historico: list[dict], processados: list[dict]) -> None:
 
 def atualizar(limite: int | None = None) -> None:
     historico, processados = _ler_csv(HISTORICO), _ler_csv(PROCESSADOS)
-    ja_vistos = {linha["url"] for linha in processados}
+    # laudos lidos ou ilegíveis não são baixados de novo; os que deram erro de download são tentados outra vez
+    ja_vistos = {linha["url"] for linha in processados if linha["situacao"] in ("ok", "ilegivel")}
+    processados = [linha for linha in processados if linha["situacao"] in ("ok", "ilegivel")]
     html = _baixar(PAGINA).decode("utf-8", errors="replace")
     novos = [url for url in listar_pdfs(html) if url not in ja_vistos]
     if limite:
@@ -105,7 +115,7 @@ def atualizar(limite: int | None = None) -> None:
             contagem[registrar(url, Path(arquivo.name), historico, processados)] += 1
         if numero % 10 == 0:
             _salvar(historico, processados)  # guarda o progresso no meio do caminho
-        time.sleep(1)  # não sobrecarregar o site
+        time.sleep(2)  # não sobrecarregar o site
     _salvar(historico, processados)
     print(f"Lidos: {contagem['ok']} · ilegíveis: {contagem['ilegivel']} · com erro de download: {contagem['erro']}")
 
