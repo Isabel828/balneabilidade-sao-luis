@@ -8,7 +8,7 @@ import numpy as np
 from matplotlib.colors import ListedColormap
 from matplotlib.patches import Patch
 
-from balneabilidade.analise import RAIZ, carregar
+from balneabilidade.analise import RAIZ, ao_longo_do_tempo, carregar
 
 VERDE, LARANJA, SEM_DADO = "#2e8b57", "#d95a2b", "#eef0f3"
 
@@ -43,5 +43,37 @@ def main() -> None:
     plt.close(fig)
 
 
+def sazonalidade() -> None:
+    """Gera docs/sazonalidade.png: percentual médio de pontos próprios por mês do ano."""
+    historico, _ = carregar()
+    tempo = ao_longo_do_tempo(historico)
+    tempo["mes"] = tempo["data_coleta"].dt.month
+    media = tempo.groupby("mes").apply(lambda g: 100 * g["pontos_proprios"].sum() / g["pontos"].sum())
+    meses = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"]
+    fig, ax = plt.subplots(figsize=(9, 3.8))
+    cores = [LARANJA if v < 50 else VERDE for v in media.reindex(range(1, 13)).to_numpy()]
+    barras = ax.bar(meses, media.reindex(range(1, 13)).to_numpy(), color=cores, width=0.62)
+    for barra in barras:
+        ax.text(barra.get_x() + barra.get_width() / 2, barra.get_height() + 1.5, f"{barra.get_height():.0f}%",
+                ha="center", fontsize=8.5, color="#1f272b")
+    ax.set_ylim(0, 100)
+    ax.set_ylabel("Pontos próprios (%)", color="#6b7780")
+    for lado in ("top", "right"):
+        ax.spines[lado].set_visible(False)
+    ax.spines["left"].set_color("#e3e7ea")
+    ax.spines["bottom"].set_color("#e3e7ea")
+    ax.tick_params(colors="#6b7780")
+    ax.grid(axis="y", color="#e3e7ea", linewidth=0.8)
+    ax.set_axisbelow(True)
+    ax.set_title("Percentual de pontos próprios por mês do ano", loc="left", fontsize=12, fontweight="bold",
+                 color="#1f272b", pad=24)
+    ax.text(0, 1.03, f"média de {tempo['data_coleta'].nunique()} laudos · em laranja, menos da metade dos pontos próprios",
+            transform=ax.transAxes, fontsize=9, color="#6b7780")
+    fig.tight_layout()
+    fig.savefig(RAIZ / "docs" / "sazonalidade.png", dpi=130)
+    plt.close(fig)
+
+
 if __name__ == "__main__":
     main()
+    sazonalidade()

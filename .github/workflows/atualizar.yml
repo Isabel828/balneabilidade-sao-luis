@@ -32,6 +32,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add dados docs/historico.png
+          git add dados docs/historico.png docs/sazonalidade.png
           git diff --cached --quiet || git commit -m "Laudos de balneabilidade atualizados"
           git push

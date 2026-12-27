@@ -12,6 +12,7 @@ A Secretaria de Meio Ambiente do Maranhão (SEMA-MA) publica toda semana um laud
 
 - [Problema](#problema)
 - [Como resolve](#como-resolve)
+- [Resultados](#resultados)
 - [Painel](#painel)
 - [Tecnologias](#tecnologias)
 - [Estrutura do projeto](#estrutura-do-projeto)
@@ -38,6 +39,19 @@ A Secretaria de Meio Ambiente do Maranhão (SEMA-MA) publica toda semana um laud
 5. **Atualização automática:** um workflow do GitHub Actions repete tudo toda terça-feira e salva os dados novos no repositório.
 6. **Painel:** mapa dos 22 pontos com a condição mais recente, ranking das praias e evolução ao longo do tempo.
 
+## Resultados
+
+Com 207 laudos lidos automaticamente, de mar/2022 a dez/2026 (44 linhas vieram de laudos escaneados, lidos por OCR):
+
+1. **A chuva manda na balneabilidade.** De fevereiro a junho, época de chuvas em São Luís, só 27% a 39% dos pontos ficam próprios, em média. De setembro a dezembro, são 73% a 86%. Em 2022, houve laudos seguidos com nenhum dos 22 pontos próprio, de maio a julho.
+2. **São Marcos é a praia mais crítica.** O ponto P08 (em frente à Banca de Jornal da Litorânea) esteve próprio em só 10,6% dos laudos, e o P07 (prédio do Heliporto) em 23,7%. O P07 está impróprio há 23 laudos seguidos.
+3. **As praias mais urbanas de São Luís são as piores.** São Marcos (34,6% de laudos próprios), Ponta d'Areia (45,1%) e Olho d'Água (52,5%) ficam abaixo das praias de Raposa, Paço do Lumiar e São José de Ribamar, que vão de 65% a 88%.
+4. **O Mangue Seco, na Raposa, é o ponto mais estável:** próprio em 87,9% dos laudos.
+
+<img src="docs/sazonalidade.png" alt="Percentual de pontos próprios por mês do ano" width="820">
+
+Os resultados acima são do histórico disponível em dez/2026 e mudam a cada coleta semanal.
+
 ## Painel
 
 ```bash
@@ -52,7 +66,9 @@ streamlit run app.py
 | Pontos próprios por laudo | Quantos dos 22 pontos estavam próprios em cada semana |
 | Por ponto | Condição atual, há quantos laudos está nela e percentual histórico de laudos próprios |
 
-<img src="docs/painel.png" alt="Painel com indicadores, mapa e tabelas" width="820">
+<img src="docs/painel.png" alt="Painel com indicadores, ranking das praias e evolução semanal" width="820">
+
+O mapa com os 22 pontos aparece logo abaixo dos indicadores quando o painel roda no seu computador.
 
 ## Tecnologias
 
