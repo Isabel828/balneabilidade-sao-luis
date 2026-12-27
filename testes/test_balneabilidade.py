@@ -71,3 +71,14 @@ def test_indicadores_por_praia_e_tempo():
     praias = por_praia(por_ponto(_historico(), PONTOS)).set_index("praia")
     assert praias.loc["Ponta d'Areia", "proprio_pct"] == pytest.approx(55.6)
     assert ao_longo_do_tempo(_historico())["pontos_proprios"].tolist() == [20, 21, 21]
+
+
+def test_pdf_corrompido_vira_ilegivel(tmp_path):
+    from balneabilidade.coleta import registrar
+
+    quebrado = tmp_path / "quebrado.pdf"
+    quebrado.write_bytes(b"%PDF-1.4 conteudo cortado")
+    historico, processados = [], []
+    assert registrar("https://exemplo/quebrado.pdf", quebrado, historico, processados) == "ilegivel"
+    assert historico == []
+    assert processados[0]["situacao"] == "ilegivel"

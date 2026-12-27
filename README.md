@@ -2,7 +2,7 @@
 
 **Histórico e painel da qualidade da água das praias, a partir dos laudos oficiais da SEMA-MA**
 
-`Python 3.12` · `OCR (Tesseract)` · `pandas` · `Streamlit` · `GitHub Actions` · `6 testes automatizados`
+`Python 3.12` · `OCR (Tesseract)` · `pandas` · `Streamlit` · `GitHub Actions` · `7 testes automatizados`
 
 A Secretaria de Meio Ambiente do Maranhão (SEMA-MA) publica toda semana um laudo em PDF dizendo quais dos 22 pontos das praias da Grande São Luís estão próprios ou impróprios para banho. Cada laudo mostra só a semana atual, e alguns são imagens escaneadas. Este projeto baixa todos os laudos, lê cada um (com OCR quando é imagem), monta um histórico e mostra num painel quais praias costumam estar próprias e quais vivem impróprias.
 
@@ -142,7 +142,7 @@ O critério de próprio ou impróprio é o da Resolução CONAMA nº 274/2000, a
 python -m pytest
 ```
 
-Os 6 testes conferem: leitura de um laudo com texto, leitura de um laudo escaneado por OCR, recusa de laudo incompleto, extração dos links de PDF da página (com links repetidos, externos e do Google Drive), indicadores por ponto e indicadores por praia e no tempo.
+Os 7 testes conferem: leitura de um laudo com texto, leitura de um laudo escaneado por OCR, recusa de laudo incompleto, PDF corrompido registrado como ilegível, extração dos links de PDF da página (com links repetidos, externos e do Google Drive), indicadores por ponto e indicadores por praia e no tempo.
 
 ## Limitações
 

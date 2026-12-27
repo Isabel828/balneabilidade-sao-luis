@@ -61,8 +61,9 @@ def registrar(url: str, caminho_pdf: Path, historico: list[dict], processados: l
     hoje = date.today().isoformat()
     try:
         laudo = ler_laudo(caminho_pdf)
-    except LaudoIlegivel as erro:
-        processados.append({"url": url, "situacao": "ilegivel", "data_coleta": "", "detalhe": str(erro),
+    except Exception as erro:  # PDF corrompido, ilegível ou fora do padrão: registra e segue
+        detalhe = str(erro) if isinstance(erro, LaudoIlegivel) else f"{type(erro).__name__}: {erro}"
+        processados.append({"url": url, "situacao": "ilegivel", "data_coleta": "", "detalhe": detalhe[:200],
                             "processado_em": hoje})
         return "ilegivel"
     for ponto, condicao in laudo.condicoes.items():
@@ -71,6 +72,12 @@ def registrar(url: str, caminho_pdf: Path, historico: list[dict], processados: l
     processados.append({"url": url, "situacao": "ok", "data_coleta": laudo.data_coleta.isoformat(),
                         "detalhe": laudo.metodo, "processado_em": hoje})
     return "ok"
+
+
+def _salvar(historico: list[dict], processados: list[dict]) -> None:
+    historico.sort(key=lambda linha: (linha["data_coleta"], linha["ponto"]))
+    _gravar_csv(HISTORICO, historico, CABECALHO_HISTORICO)
+    _gravar_csv(PROCESSADOS, processados, CABECALHO_PROCESSADOS)
 
 
 def atualizar(limite: int | None = None) -> None:
@@ -82,9 +89,11 @@ def atualizar(limite: int | None = None) -> None:
         novos = novos[:limite]
     print(f"{len(novos)} laudos novos para processar")
     contagem = {"ok": 0, "ilegivel": 0, "erro": 0}
-    for url in novos:
+    for numero, url in enumerate(novos, start=1):
         try:
             conteudo = _baixar(url)
+            if not conteudo.startswith(b"%PDF"):
+                raise ValueError("o link não devolveu um PDF")
         except Exception as erro:  # link quebrado no site: registra e segue
             processados.append({"url": url, "situacao": "erro", "data_coleta": "", "detalhe": str(erro)[:200],
                                 "processado_em": date.today().isoformat()})
@@ -94,10 +103,10 @@ def atualizar(limite: int | None = None) -> None:
             arquivo.write(conteudo)
             arquivo.flush()
             contagem[registrar(url, Path(arquivo.name), historico, processados)] += 1
+        if numero % 10 == 0:
+            _salvar(historico, processados)  # guarda o progresso no meio do caminho
         time.sleep(1)  # não sobrecarregar o site
-    historico.sort(key=lambda linha: (linha["data_coleta"], linha["ponto"]))
-    _gravar_csv(HISTORICO, historico, CABECALHO_HISTORICO)
-    _gravar_csv(PROCESSADOS, processados, CABECALHO_PROCESSADOS)
+    _salvar(historico, processados)
     print(f"Lidos: {contagem['ok']} · ilegíveis: {contagem['ilegivel']} · com erro de download: {contagem['erro']}")
 
 
