@@ -1,3 +1,228 @@
 url,situacao,data_coleta,detalhe,processado_em
 https://www.sema.ma.gov.br/uploads/sema/docs/laudo_de_balneabilidade_14_12_2026.pdf,ok,2026-12-14,OCR,2026-12-27
 https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_22_12_2026_.pdf,ok,2026-12-22,texto,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_02_02_2026.pdf,ok,2026-02-02,texto,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/laudo_de_balneabilidade_09_12_2026_laudo_de_balneabilidade_09_12_2026_(2).pdf,ok,2026-12-09,OCR,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/laudo_de_balneabilidade_30_11_2026.pdf,ilegivel,,Foram encontradas 20 condições; o laudo tem 22 pontos.,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_23_11_2026.pdf,ok,2026-11-23,texto,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_16_11_2026.pdf,ok,2026-11-16,texto,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_09_11_2026.pdf,ok,2026-11-09,texto,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade__03_11_2026.pdf,ok,2026-11-03,texto,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_27_10_2026.pdf,ok,2026-10-27,texto,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/laudo_de_balneabilidade_19_10_2026.pdf,ok,2026-10-19,texto,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/7C80EB0F-D716-4CB4-9468-E6C636E06F4C.pdf,ilegivel,,Foram encontradas 10 condições; o laudo tem 22 pontos.,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_06_10_2026.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_28_09_2026.pdf,ok,2026-09-28,texto,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_21_09_2026.pdf,ok,2026-09-21,texto,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_14_09_2026.pdf,ok,2026-09-14,texto,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_09_09_2026.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_31_08_2026.pdf,ok,2026-08-31,texto,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_24_08_2026.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_17_08_2026.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_10_08_2026.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_03_08_2026.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_29_07_2026.pdf,ok,2026-07-29,texto,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_20_07_2026.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_13_07_2026.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/laudo_de_balneabilidade_08_07_2026.pdf,erro,,<urlopen error [Errno 104] Connection reset by peer>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/laudo_de_balneabilidade_01_07_2026.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_22_06_2026.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_08_06_2026.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/~.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/laudo_de_balneabilidade_15_06_2026.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_25_05_2026.pdf,ok,2026-05-25,texto,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_18_05_2026.pdf,ok,2026-05-18,texto,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_11_05_2026.pdf,ok,2026-05-11,texto,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_04_05_2026.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/laudo_de_balneabilidade_27_04_2026.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/laudo_de_balneabilidade_22_04_2026_(1).pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_13_04_2026_pdf.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_06_04_2026.pdf,ok,2026-04-06,texto,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_30_03_2026.pdf,ok,2026-03-30,texto,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_23_03_2026.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_16_03_2026.pdf,ok,2026-03-16,texto,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_09_03_2026.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/laudo_de_balneabilidade_02_03_2026.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_23_02_2026.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_18_02_2026.pdf,ok,2026-02-18,texto,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/laudo_de_balneabilidade_09_02_2026.pdf,ok,2026-02-09,texto,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_20_01_202.6.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_12_01_202.6.pdf,ok,2026-01-12,texto,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_05_01_2026.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_22_12_2025.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_22_12_2025_(1).pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_15_12_2025.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_09_12_2025.pdf,ok,2025-12-09,texto,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_01_12_2025.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_24_11_2025.pdf,ok,2025-11-24,texto,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_17_11_2025.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_10_11_2025_.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_03_11_2025.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_28_10_2025.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_20_10_2025.pdf,ok,2025-10-20,texto,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_13_10_2025.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_06_10_2025.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_29_09_2025.pdf,ok,2025-09-29,texto,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_22_09_2025.pdf,ok,2025-09-22,texto,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_15_09_2025.pdf,ok,2025-09-15,texto,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_09_09_2025.pdf,erro,,<urlopen error [Errno 104] Connection reset by peer>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_01_09_2025.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_25_08_2025.pdf,erro,,<urlopen error [Errno 104] Connection reset by peer>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/laudo_de_balneabilidade_21_08_2025.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_11_08_2025.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/laudo_de_balneabilidade_04_08_2025.pdf,ok,2025-08-04,texto,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/laudo_de_balneabilidade_29_07_2025.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_21_07_2025.pdf,ok,2025-07-21,texto,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_14_07_2025.pdf,ok,2025-07-14,texto,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_07_07_2025.pdf,ok,2025-07-07,texto,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_01_07_2025.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_23_06_2025.pdf,ok,2025-06-23,texto,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_16_06_2025.pdf,ok,2025-06-16,texto,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_09_06_2025.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_02_06_2025.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_26_05_2025.pdf,erro,,<urlopen error [Errno 104] Connection reset by peer>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_19_05_2025.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_12_05_2025.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/laudo_de_balneabilidade_05_05_2025.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_28_04_2025.pdf,ok,2025-04-28,texto,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_22_04_2025_-_Copia.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_14_04_2025.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_07_04_2025.pdf,ok,2025-04-07,texto,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_31_03_2025.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_24_03_2025.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_17_03_2025.pdf,erro,,<urlopen error [Errno 104] Connection reset by peer>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/laudo_de_balneabilidade_10_03_2025.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_05_03_2025.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/laudo_de_balneabilidade_24_02_2025.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_18_02_2025.pdf,ok,2025-02-18,texto,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_10_02_2025.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_03_02_2025.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_27_01_2025.pdf,ok,2025-01-27,texto,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_21_01_2025.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_13_01_2025.pdf,erro,,<urlopen error [Errno 104] Connection reset by peer>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/laudo_de_balneabilidade_06_01_2025.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_30_12_2024.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_23_12_2024.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_16_12_2024.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_09_12_2024.pdf,ok,2024-12-09,texto,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_02_12_2024.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_25_11_2024.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_18_11_2024.pdf,ok,2024-11-18,texto,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_11_11_2024.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_04_11_2024.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/laudo_de_balneabilidade_29_10_2024.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_21_10_2024.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_07_10_2024.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/laudo_de_balneabilidade_30_09_2024.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_16_09_2024.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_09_09_2024.pdf,ok,2024-09-09,texto,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_02_09_2024.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_26_08_2024_%281%29.pdf,ok,2024-08-26,texto,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_19_08_2024.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/laudo_de_balneabilidade_13_08_2024.pdf,erro,,<urlopen error [Errno 104] Connection reset by peer>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_05_08_2024.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_29_07_2024.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_22_07_2024.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_15_07_2024.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_08_07_2024_%281%29.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_01_07_2024.pdf,ok,2024-07-01,texto,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_24_06_2024.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_17_06_2024.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_10_06_2024.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_03_06_2024.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_27_05_2024.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_20_05_2024.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_14_05_2024.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_06_05_2024.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_29_04_2024.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_22_04_2024.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_15_04_2024.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_08_04_2024.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_01_04_2024.pdf,ok,2024-04-01,texto,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/laudo_de_balneabilidade_25_03_2024.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_18_03_2024.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_11_03_2024.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_04_03_2024.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_26_02_2024.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_19_02_2024.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/laudo_de_balneabilidade_14_02_24.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_05_02_2024.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_29_01_2024.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/laudo_de_balneabilidade_22_01_2024_%281%29.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_15_01_2024.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_08_01_2024.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/laudo_de_balneabilidade_02_01_2024.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_27_12_2023.pdf,ok,2023-12-27,texto,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_18_12_2023.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_11_12_2023.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_04_12_2023.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/laudo_de_balneabilidade_27_11_2023_%281%29.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_20_11_2023.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_13_11_2023.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_06_11_2023.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_30_10_2023.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_23_10_2023.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_16_10_2023.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade-09-10-2023.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_02_10_2023.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_25_09_2023.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_18_09_23.pdf,ok,2023-09-18,texto,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade-11-09-2023.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade-04-09-2023.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_28_08_2023.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/laudo_de_balneabilidade_21_08_2023.pdf,ok,2023-08-21,texto,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_14_08_2023.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_07_08_2023.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/laudo_de_balneabilidade_31_07_2023.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/laudo_de_balneabilidade_24_07_2023.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/laudo_de_balneabilidade_17_07_2023_%281%29.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/laudo_de_balneabilidade_10_07_2023.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_03_07_2023.pdf,ok,2023-07-03,texto,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/laudo_de_balneabilidade_26_06_2023.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/laudo_de_balneabilidade_17.04.2023_a_15_.05.2023.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_12_12_2022.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_05_12_2022.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/laudo_de_balneabilidade_29_11_2022.pdf,ok,2022-11-29,texto,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/laudo_de_balneabilidade_21_11_2022.pdf,erro,,<urlopen error [Errno 104] Connection reset by peer>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_16_11_2022.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://sema.ma.gov.br/uploads/sema/docs/laudo_de_balneabilidade_10_10_a_07_11_2022.pdf,erro,,<urlopen error [Errno 104] Connection reset by peer>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/laudo_de_balneabilidade_03.10_a_03_.11.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_24_10_2022.pdf,ok,2022-10-24,texto,2026-12-27
+https://sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_17_10_2022.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/laudo_de_balneabilidade_10_10_22.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://sema.ma.gov.br/uploads/sema/docs/laudo_de_balneabilidade_03_10.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_26_09_2022.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_12_09_2022.pdf,ok,2022-09-12,texto,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_29_08_2022_%281%29.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_22_08_2022.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://sema.ma.gov.br/uploads/sema/audios/laudo_de_balneabilidade_15_08_2022.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_08_08_2022.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/laudo_de_balneabilidade_01_08_2022.pdf,ok,2022-08-01,texto,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/laudo_de_balneabilidade_25_07_2022_atualizado.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/laudo_de_balneabilidade_19_07_2022_.pdf,ok,2022-07-19,texto,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_11_07_2022.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_04_07_2022.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_27_06_2022.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/audios/Laudo_de_Balneabilidade_20_06_2022.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_13_06_2022.pdf,ok,2022-06-13,texto,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_06_06_2022.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_31_05_2022.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_23_05_2022.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_16_05_2022.pdf,ok,2022-05-16,texto,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_09_05_2022.pdf,ok,2022-05-09,texto,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_26_04_2022.pdf,ok,2022-04-26,texto,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_18_04_2022_%281%29.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_04_04_2022.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_Balneabilidade_28_03_2022.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://www.sema.ma.gov.br/uploads/sema/docs/Laudo_de_balneabilidade_21-02_a_21-03-2022.pdf,erro,,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>,2026-12-27
+https://legislacao.sema.ma.gov.br/arquivos/1647630104.pdf,erro,,<urlopen error timed out>,2026-12-27
+https://legislacao.sema.ma.gov.br/arquivos/1646940086.pdf,erro,,<urlopen error timed out>,2026-12-27
+https://legislacao.sema.ma.gov.br/arquivos/1646423439.pdf,erro,,<urlopen error timed out>,2026-12-27
+https://legislacao.sema.ma.gov.br/arquivos/1645739650.pdf,erro,,<urlopen error timed out>,2026-12-27
+https://legislacao.sema.ma.gov.br/arquivos/1645214996.pdf,erro,,<urlopen error timed out>,2026-12-27
+https://legislacao.sema.ma.gov.br/arquivos/1644605058.pdf,erro,,<urlopen error timed out>,2026-12-27
+http://www3.sema.ma.gov.br/files/2022/02/Laudo-de-Balneabilidade_31_01_2022.pdf,erro,,Remote end closed connection without response,2026-12-27
+https://www.sema.ma.gov.br/files/2022/01/Laudo-de-Balneabilidade_25_01_2022.pdf,erro,,o link não devolveu um PDF,2026-12-27
+https://www.sema.ma.gov.br/files/2022/01/Laudo-de-Balneabilidade_17_01_2022.pdf,erro,,o link não devolveu um PDF,2026-12-27
+https://www.sema.ma.gov.br/files/2022/01/Laudo-de-Balneabilidade_10_01_2022.pdf,erro,,o link não devolveu um PDF,2026-12-27
+https://www.sema.ma.gov.br/files/2022/01/Laudo-de-Balneabilidade_04_01_2022.pdf,erro,,o link não devolveu um PDF,2026-12-27
